@@ -1,0 +1,6 @@
+pyperclip
+mss
+pyautogui
+pynput
+opencv-python
+numpy
